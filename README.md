@@ -83,7 +83,7 @@ An AWS account is not required for local implementation.
 ## 5. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/devops-assignment.git
+git clone https://github.com/divesh-bhakari/devops-assignment.git
 cd devops-assignment
 ```
 
